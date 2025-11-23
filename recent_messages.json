@@ -1,0 +1,470 @@
+[
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote BRONZE",
+    "time": 1763910825
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763910804
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763910260
+  },
+  {
+    "type": "start",
+    "user": "Lyraababe",
+    "text": "/start - Menu Principal",
+    "time": 1763910205
+  },
+  {
+    "type": "venda",
+    "user": "Lyraababe",
+    "text": "Finalizou compra: Pacote BRONZE",
+    "time": 1763909737
+  },
+  {
+    "type": "start",
+    "user": "Lyraababe",
+    "text": "/start - Menu Principal",
+    "time": 1763909729
+  },
+  {
+    "type": "venda",
+    "user": "Lyraababe",
+    "text": "Finalizou compra: Pacote BRONZE",
+    "time": 1763902036
+  },
+  {
+    "type": "start",
+    "user": "Lyraababe",
+    "text": "/start - Menu Principal",
+    "time": 1763902020
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote DIAMANTE",
+    "time": 1763853514
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763852977
+  },
+  {
+    "type": "media",
+    "user": "neideprincess",
+    "text": "<media forwarded>",
+    "time": 1763852540
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote DIAMANTE",
+    "time": 1763852424
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763852396
+  },
+  {
+    "type": "text",
+    "user": "geraldox1",
+    "text": "Oi lyra babe! 💖 Vim pelo pacote Bronze e estou super animado para receber meu presente!",
+    "time": 1763852038
+  },
+  {
+    "type": "start",
+    "user": "geraldox1",
+    "text": "/start - Menu Principal",
+    "time": 1763852037
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote DIAMANTE",
+    "time": 1763834305
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763834297
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote DIAMANTE",
+    "time": 1763834218
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763834208
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763834200
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote DIAMANTE",
+    "time": 1763834045
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763834033
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: VIP Semanal",
+    "time": 1763833771
+  },
+  {
+    "type": "callback",
+    "user": "neideprincess",
+    "text": "Acessou Menu VIP",
+    "time": 1763833754
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763833750
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote DIAMANTE",
+    "time": 1763833706
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763833701
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote DIAMANTE",
+    "time": 1763833660
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763833657
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote DIAMANTE",
+    "time": 1763833532
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763833526
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote BRONZE",
+    "time": 1763833503
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763833480
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: VIP Semanal",
+    "time": 1763833395
+  },
+  {
+    "type": "callback",
+    "user": "neideprincess",
+    "text": "Acessou Menu VIP",
+    "time": 1763833389
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763833387
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote DIAMANTE",
+    "time": 1763833377
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763833373
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote BRONZE",
+    "time": 1763833358
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763833351
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote DIAMANTE",
+    "time": 1763833295
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763833290
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763832963
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: VIP Vitalício",
+    "time": 1763806946
+  },
+  {
+    "type": "callback",
+    "user": "neideprincess",
+    "text": "Acessou Menu VIP",
+    "time": 1763806913
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763806893
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: VIP Mensal",
+    "time": 1763750933
+  },
+  {
+    "type": "callback",
+    "user": "neideprincess",
+    "text": "Acessou Menu VIP",
+    "time": 1763750920
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763750911
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote BRONZE",
+    "time": 1763750803
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763750756
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote BRONZE",
+    "time": 1763750270
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763750261
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: VIP Semanal",
+    "time": 1763750170
+  },
+  {
+    "type": "callback",
+    "user": "neideprincess",
+    "text": "Acessou Menu VIP",
+    "time": 1763750149
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763750147
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote DIAMANTE",
+    "time": 1763750094
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763750078
+  },
+  {
+    "type": "venda",
+    "user": "neideprincess",
+    "text": "Finalizou compra: Pacote BRONZE",
+    "time": 1763750007
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763749955
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763749095
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763749094
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start - Menu Principal",
+    "time": 1763744950
+  },
+  {
+    "type": "text",
+    "user": "neideprincess",
+    "text": "Oi lyra babe! 💖 Vim pela assinatura mensal do canal VIP e quero aproveitar tudo que vocês oferecem!",
+    "time": 1763744940
+  },
+  {
+    "type": "voz",
+    "user": "neideprincess",
+    "text": "/voz enviado",
+    "time": 1763743860
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start",
+    "time": 1763743848
+  },
+  {
+    "type": "media",
+    "user": "neideprincess",
+    "text": "<media forwarded>",
+    "time": 1763740342
+  },
+  {
+    "type": "text",
+    "user": "Lyraababe",
+    "text": "Oi lyra babe! 💖 Vim pelo pacote Diamante e mal posso esperar pelo meu conteúdo exclusivo!",
+    "time": 1763738524
+  },
+  {
+    "type": "voz",
+    "user": "Lyraababe",
+    "text": "/voz enviado",
+    "time": 1763738313
+  },
+  {
+    "type": "start",
+    "user": "Lyraababe",
+    "text": "/start",
+    "time": 1763738300
+  },
+  {
+    "type": "voz",
+    "user": "Lyraababe",
+    "text": "/voz enviado",
+    "time": 1763738236
+  },
+  {
+    "type": "text",
+    "user": "Lyraababe",
+    "text": "esta bem",
+    "time": 1763737981
+  },
+  {
+    "type": "text",
+    "user": "Lyraababe",
+    "text": "sim",
+    "time": 1763737970
+  },
+  {
+    "type": "text",
+    "user": "Lyraababe",
+    "text": "oi",
+    "time": 1763737941
+  },
+  {
+    "type": "text",
+    "user": "Lyraababe",
+    "text": "oi",
+    "time": 1763737745
+  },
+  {
+    "type": "voz",
+    "user": "neideprincess",
+    "text": "/voz enviado",
+    "time": 1763737627
+  },
+  {
+    "type": "start",
+    "user": "neideprincess",
+    "text": "/start",
+    "time": 1763737595
+  },
+  {
+    "type": "text",
+    "user": "neideprincess",
+    "text": "kjbweenk",
+    "time": 1763737594
+  }
+]
